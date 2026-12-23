@@ -1,0 +1,6 @@
+{
+  "name": "BornoBoard",
+  "description": "A Gboard-style English and Bengali mobile keyboard with instant phonetic transliteration, full emoji picker, custom themes, resizable height, built-in notepad, and daily clipboard history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
